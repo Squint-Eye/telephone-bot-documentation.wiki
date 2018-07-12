@@ -2,7 +2,7 @@
 Telephone-Bot does Profiles, Minigames, SplatoonWiki, Splatoon2.ink, Moderation, Utilities, Fun, Music, and More!
 
 ### Documentation
-Profile Module
+[Profile Module](https://github.com/Squint-Eye/telephone-bot-documentation/wiki/Profile)
 
 Factopedia Module
 
