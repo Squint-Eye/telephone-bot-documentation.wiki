@@ -20,5 +20,7 @@ Fun Module
 
 ## Official Support Discord
 [Official Support Discord](https://discord.gg/Frqzqb)
+
 [Telephone-Bot Hub Discord](https://discord.gg/uJaesDe)
+
 [Telephone-Bot DiscordBots.org](https://discordbots.org/bot/458431964119040000)
